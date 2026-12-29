@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T16:55:41+00:00",
+  "title": "Design System: Pra onde hoje, ZN?",
+  "extensions": {
+    "colorMeta": {
+      "garrafa": {
+        "role": "garrafa",
+        "displayName": "Garrafa",
+        "canonical": "#123d30",
+        "tonalRamp": [
+          "color-mix(in oklch, #123d30 40%, black)",
+          "color-mix(in oklch, #123d30 60%, black)",
+          "color-mix(in oklch, #123d30 80%, black)",
+          "color-mix(in oklch, #123d30 100%, black)",
+          "color-mix(in oklch, #123d30 75%, white)",
+          "color-mix(in oklch, #123d30 50%, white)",
+          "color-mix(in oklch, #123d30 28%, white)",
+          "color-mix(in oklch, #123d30 10%, white)"
+        ]
+      },
+      "garrafa-claro": {
+        "role": "garrafa-claro",
+        "displayName": "Garrafa claro",
+        "canonical": "#1f5644",
+        "tonalRamp": [
+          "color-mix(in oklch, #1f5644 40%, black)",
+          "color-mix(in oklch, #1f5644 60%, black)",
+          "color-mix(in oklch, #1f5644 80%, black)",
+          "color-mix(in oklch, #1f5644 100%, black)",
+          "color-mix(in oklch, #1f5644 75%, white)",
+          "color-mix(in oklch, #1f5644 50%, white)",
+          "color-mix(in oklch, #1f5644 28%, white)",
+          "color-mix(in oklch, #1f5644 10%, white)"
+        ]
+      },
+      "etiqueta": {
+        "role": "etiqueta",
+        "displayName": "Etiqueta",
+        "canonical": "#f6bb42",
+        "tonalRamp": [
+          "color-mix(in oklch, #f6bb42 40%, black)",
+          "color-mix(in oklch, #f6bb42 60%, black)",
+          "color-mix(in oklch, #f6bb42 80%, black)",
+          "color-mix(in oklch, #f6bb42 100%, black)",
+          "color-mix(in oklch, #f6bb42 75%, white)",
+          "color-mix(in oklch, #f6bb42 50%, white)",
+          "color-mix(in oklch, #f6bb42 28%, white)",
+          "color-mix(in oklch, #f6bb42 10%, white)"
+        ]
+      },
+      "etiqueta-tinta": {
+        "role": "etiqueta-tinta",
+        "displayName": "Etiqueta tinta",
+        "canonical": "#2a1c00",
+        "tonalRamp": [
+          "color-mix(in oklch, #2a1c00 40%, black)",
+          "color-mix(in oklch, #2a1c00 60%, black)",
+          "color-mix(in oklch, #2a1c00 80%, black)",
+          "color-mix(in oklch, #2a1c00 100%, black)",
+          "color-mix(in oklch, #2a1c00 75%, white)",
+          "color-mix(in oklch, #2a1c00 50%, white)",
+          "color-mix(in oklch, #2a1c00 28%, white)",
+          "color-mix(in oklch, #2a1c00 10%, white)"
+        ]
+      },
+      "papel": {
+        "role": "papel",
+        "displayName": "Papel",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "color-mix(in oklch, #ffffff 40%, black)",
+          "color-mix(in oklch, #ffffff 60%, black)",
+          "color-mix(in oklch, #ffffff 80%, black)",
+          "color-mix(in oklch, #ffffff 100%, black)",
+          "color-mix(in oklch, #ffffff 75%, white)",
+          "color-mix(in oklch, #ffffff 50%, white)",
+          "color-mix(in oklch, #ffffff 28%, white)",
+          "color-mix(in oklch, #ffffff 10%, white)"
+        ]
+      },
+      "tinta": {
+        "role": "tinta",
+        "displayName": "Tinta",
+        "canonical": "#14211c",
+        "tonalRamp": [
+          "color-mix(in oklch, #14211c 40%, black)",
+          "color-mix(in oklch, #14211c 60%, black)",
+          "color-mix(in oklch, #14211c 80%, black)",
+          "color-mix(in oklch, #14211c 100%, black)",
+          "color-mix(in oklch, #14211c 75%, white)",
+          "color-mix(in oklch, #14211c 50%, white)",
+          "color-mix(in oklch, #14211c 28%, white)",
+          "color-mix(in oklch, #14211c 10%, white)"
+        ]
+      },
+      "tinta-suave": {
+        "role": "tinta-suave",
+        "displayName": "Tinta suave",
+        "canonical": "#54635c",
+        "tonalRamp": [
+          "color-mix(in oklch, #54635c 40%, black)",
+          "color-mix(in oklch, #54635c 60%, black)",
+          "color-mix(in oklch, #54635c 80%, black)",
+          "color-mix(in oklch, #54635c 100%, black)",
+          "color-mix(in oklch, #54635c 75%, white)",
+          "color-mix(in oklch, #54635c 50%, white)",
+          "color-mix(in oklch, #54635c 28%, white)",
+          "color-mix(in oklch, #54635c 10%, white)"
+        ]
+      },
+      "vidro": {
+        "role": "vidro",
+        "displayName": "Vidro",
+        "canonical": "#eef3f0",
+        "tonalRamp": [
+          "color-mix(in oklch, #eef3f0 40%, black)",
+          "color-mix(in oklch, #eef3f0 60%, black)",
+          "color-mix(in oklch, #eef3f0 80%, black)",
+          "color-mix(in oklch, #eef3f0 100%, black)",
+          "color-mix(in oklch, #eef3f0 75%, white)",
+          "color-mix(in oklch, #eef3f0 50%, white)",
+          "color-mix(in oklch, #eef3f0 28%, white)",
+          "color-mix(in oklch, #eef3f0 10%, white)"
+        ]
+      },
+      "vidro-forte": {
+        "role": "vidro-forte",
+        "displayName": "Vidro forte",
+        "canonical": "#e1eae5",
+        "tonalRamp": [
+          "color-mix(in oklch, #e1eae5 40%, black)",
+          "color-mix(in oklch, #e1eae5 60%, black)",
+          "color-mix(in oklch, #e1eae5 80%, black)",
+          "color-mix(in oklch, #e1eae5 100%, black)",
+          "color-mix(in oklch, #e1eae5 75%, white)",
+          "color-mix(in oklch, #e1eae5 50%, white)",
+          "color-mix(in oklch, #e1eae5 28%, white)",
+          "color-mix(in oklch, #e1eae5 10%, white)"
+        ]
+      },
+      "linha": {
+        "role": "linha",
+        "displayName": "Linha",
+        "canonical": "#dde5e0",
+        "tonalRamp": [
+          "color-mix(in oklch, #dde5e0 40%, black)",
+          "color-mix(in oklch, #dde5e0 60%, black)",
+          "color-mix(in oklch, #dde5e0 80%, black)",
+          "color-mix(in oklch, #dde5e0 100%, black)",
+          "color-mix(in oklch, #dde5e0 75%, white)",
+          "color-mix(in oklch, #dde5e0 50%, white)",
+          "color-mix(in oklch, #dde5e0 28%, white)",
+          "color-mix(in oklch, #dde5e0 10%, white)"
+        ]
+      },
+      "coracao": {
+        "role": "coracao",
+        "displayName": "Coracao",
+        "canonical": "#d23f2b",
+        "tonalRamp": [
+          "color-mix(in oklch, #d23f2b 40%, black)",
+          "color-mix(in oklch, #d23f2b 60%, black)",
+          "color-mix(in oklch, #d23f2b 80%, black)",
+          "color-mix(in oklch, #d23f2b 100%, black)",
+          "color-mix(in oklch, #d23f2b 75%, white)",
+          "color-mix(in oklch, #d23f2b 50%, white)",
+          "color-mix(in oklch, #d23f2b 28%, white)",
+          "color-mix(in oklch, #d23f2b 10%, white)"
+        ]
+      },
+      "estrela": {
+        "role": "estrela",
+        "displayName": "Estrela",
+        "canonical": "#c98a06",
+        "tonalRamp": [
+          "color-mix(in oklch, #c98a06 40%, black)",
+          "color-mix(in oklch, #c98a06 60%, black)",
+          "color-mix(in oklch, #c98a06 80%, black)",
+          "color-mix(in oklch, #c98a06 100%, black)",
+          "color-mix(in oklch, #c98a06 75%, white)",
+          "color-mix(in oklch, #c98a06 50%, white)",
+          "color-mix(in oklch, #c98a06 28%, white)",
+          "color-mix(in oklch, #c98a06 10%, white)"
+        ]
+      },
+      "foco": {
+        "role": "foco",
+        "displayName": "Foco",
+        "canonical": "#1666c4",
+        "tonalRamp": [
+          "color-mix(in oklch, #1666c4 40%, black)",
+          "color-mix(in oklch, #1666c4 60%, black)",
+          "color-mix(in oklch, #1666c4 80%, black)",
+          "color-mix(in oklch, #1666c4 100%, black)",
+          "color-mix(in oklch, #1666c4 75%, white)",
+          "color-mix(in oklch, #1666c4 50%, white)",
+          "color-mix(in oklch, #1666c4 28%, white)",
+          "color-mix(in oklch, #1666c4 10%, white)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Sugestão da vez"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de seção"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nome do lugar na ficha"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descrições"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Botões e filtros"
+      }
+    },
+    "shadows": [
+      {
+        "name": "flutuante",
+        "value": "0 6px 20px #0a120e47",
+        "purpose": "Botão de mapa e lista"
+      },
+      {
+        "name": "ficha-mapa",
+        "value": "0 8px 28px #0a120e40",
+        "purpose": "Ficha sobre o mapa"
+      },
+      {
+        "name": "painel",
+        "value": "-12px 0 48px #0a120e40",
+        "purpose": "Detalhes"
+      }
+    ],
+    "motion": [
+      {
+        "name": "saida",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Todas as transições"
+      },
+      {
+        "name": "varredura",
+        "value": "550ms",
+        "purpose": "Troca da foto da sugestão"
+      },
+      {
+        "name": "painel",
+        "value": "320ms",
+        "purpose": "Abertura dos detalhes"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "linha",
+        "value": "700px"
+      },
+      {
+        "name": "barra",
+        "value": "900px"
+      },
+      {
+        "name": "mapa-ao-lado",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botão principal",
+      "kind": "button",
+      "refersTo": "botao-principal",
+      "description": "Ação de ir até o lugar.",
+      "html": "<button class=\"ds-ir\">Chegar</button>",
+      "css": ".ds-ir{display:inline-flex;align-items:center;height:44px;padding:0 18px;border:0;border-radius:22px;font-weight:600;font-size:15px;cursor:pointer;transition:background-color .15s,transform .15s cubic-bezier(.16,1,.3,1);font-family:Onest,system-ui,sans-serif;background:#123d30;color:#fff}.ds-ir:hover{background:#1f5644}.ds-ir:active{transform:scale(.97)}.ds-ir:focus-visible{outline:3px solid #1666c4;outline-offset:2px}"
+    },
+    {
+      "name": "Botão suave",
+      "kind": "button",
+      "refersTo": "botao-suave",
+      "description": "Ações secundárias.",
+      "html": "<button class=\"ds-su\">Sortear</button>",
+      "css": ".ds-su{display:inline-flex;align-items:center;height:44px;padding:0 18px;border:0;border-radius:22px;font-weight:600;font-size:15px;cursor:pointer;transition:background-color .15s,transform .15s cubic-bezier(.16,1,.3,1);font-family:Onest,system-ui,sans-serif;background:#eef3f0;color:#14211c}.ds-su:hover{background:#e1eae5}.ds-su:active{transform:scale(.97)}.ds-su:focus-visible{outline:3px solid #1666c4;outline-offset:2px}"
+    },
+    {
+      "name": "Filtro ligado",
+      "kind": "chip",
+      "refersTo": "botao-principal",
+      "description": "Filtro em uso.",
+      "html": "<button class=\"ds-fi\" aria-pressed=\"true\">Aberto agora</button>",
+      "css": ".ds-fi{display:inline-flex;align-items:center;height:44px;padding:0 18px;border:0;border-radius:22px;font-weight:600;font-size:15px;cursor:pointer;transition:background-color .15s,transform .15s cubic-bezier(.16,1,.3,1);font-family:Onest,system-ui,sans-serif;background:#123d30;color:#fff}.ds-fi:hover{background:#1f5644}.ds-fi:active{transform:scale(.97)}.ds-fi:focus-visible{outline:3px solid #1666c4;outline-offset:2px}"
+    },
+    {
+      "name": "Etiqueta de aberto",
+      "kind": "custom",
+      "refersTo": "etiqueta-aberto",
+      "description": "Horário sobre a foto.",
+      "html": "<span class=\"ds-et\">Aberto até 23h</span>",
+      "css": ".ds-et{font-family:Onest,system-ui,sans-serif;display:inline-block;background:#f6bb42;color:#2a1c00;font-weight:600;font-size:14px;line-height:1.3;padding:4px 10px;border-radius:8px}"
+    },
+    {
+      "name": "Busca",
+      "kind": "input",
+      "refersTo": "busca",
+      "description": "Lugar, bairro ou comida.",
+      "html": "<input class=\"ds-bu\" type=\"search\" placeholder=\"Lugar, bairro ou comida\">",
+      "css": ".ds-bu{font-family:Onest,system-ui,sans-serif;height:44px;width:280px;border:0;border-radius:22px;background:#eef3f0;color:#14211c;padding:0 18px;font-size:16px}.ds-bu:focus-visible{outline:3px solid #1666c4}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A vitrine acesa",
+    "overview": "O guia funciona como a vitrine de uma casa aberta à noite: painel verde-garrafa, comida iluminada e uma etiqueta que diz até que horas dá para entrar. A página abre com uma resposta, não com um formulário.\n\nA cor saturada vem das fotos. A interface fica em branco, verde-garrafa e um cinza-esverdeado bem claro, e o âmbar aparece quase só na etiqueta de aberto. A tela serve igualmente a quem decide na rua, pelo celular, e a quem compara com calma, com lista e mapa lado a lado.",
+    "keyCharacteristics": [
+      "Fotografia real de comida no lugar de ilustração.",
+      "Uma família tipográfica, a Onest, com contraste por tamanho e peso.",
+      "Etiqueta âmbar de horário sobre a foto, igual em toda a página.",
+      "Botões em pílula e fotos com cantos de 14 a 20 px.",
+      "Barra de navegação ao alcance do polegar no celular."
+    ],
+    "rules": [
+      {
+        "name": "A Regra da Etiqueta",
+        "body": "Âmbar em etiqueta quer dizer aberto agora. Fechado ou sem horário usa etiqueta neutra.",
+        "section": "colors"
+      },
+      {
+        "name": "A Regra da Foto",
+        "body": "A cor forte da página vem da comida. A interface não disputa com ela.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do avisar \"Foto ilustrativa\" sempre que a foto não for da casa.",
+      "Do escolher foto do mesmo tipo de comida e variar entre fichas vizinhas.",
+      "Do manter alvos de toque com pelo menos 44 px.",
+      "Do registrar a origem de cada foto em `fotos/CREDITOS.md`."
+    ],
+    "donts": [
+      "Don't voltar aos desenhos de comida em blocos coloridos da versão anterior.",
+      "Don't usar âmbar em etiqueta de lugar fechado.",
+      "Don't publicar foto de casa ou de terceiros sem autorização."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "2800ec2647d9a15bcda5d1c13280927e0257bbcf7cf5917de89feb952cad7e86"
+  }
+}
