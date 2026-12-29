@@ -4,4 +4,4 @@ Guia de 247 bares, restaurantes, sushis, padarias, cafés e docerias da Zona Nor
 
 **Abrir o guia:** https://guioliveira16.github.io/guia-zona-norte/
 
-Notas, preços e horários são do Google Maps, consultados em 22/12/2026, e mudam. Mapa: © OpenStreetMap. Metrô: dados públicos da Prefeitura de São Paulo.
+Notas, preços e horários vêm do Google Maps e podem mudar. O mês da última atualização fica no rodapé do guia, em "Selos e dados". Mapa: © OpenStreetMap. Metrô: dados públicos da Prefeitura de São Paulo.
