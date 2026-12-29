@@ -114,7 +114,7 @@ body.mm #hd .in>:not(#nv),body.mm .rt,body.mm footer,body.mm #av{display:none}bo
 </div></main>
 <main id="res" hidden><div class="in rt"><h1 id="tt" tabindex="-1"></h1><p id="n" aria-live="polite"></p></div>
 <div id="f"><div class="in"><button type="button" class="pi" id="ab" aria-pressed="false">Aberto agora</button><select id="r" class="pi" aria-label="Região"></select><select id="pe" class="pi" aria-label="Mais perto de"></select><button type="button" class="pi" id="so"></button></div></div>
-<div class="in"><p id="gm" role="status" hidden></p><p id="av">Horários podem mudar. Confirme no Maps antes de sair.</p>
+<div class="in"><p id="gm" role="status" hidden></p><p id="av">Confirme o horário no Maps antes de sair.</p>
 <div id="pl"><div id="l"></div><div id="mp" hidden><div id="map"></div><div id="sel" aria-live="polite"></div></div><div id="z" hidden><h2 id="zh"></h2><p id="zt"></p><button class="pi ch" id="cl" type="button"></button></div></div></div>
 <button type="button" class="pi ch" id="vm"></button></main>
 <dialog id="dt" aria-labelledby="dn"><div id="dw"></div></dialog>
@@ -458,7 +458,8 @@ $('l').innerHTML=so?'':L0.map(b=>card(b,'h2',1)).join('');$('l').hidden=so||!v;c
 const vz=!T.length;[$('zh').textContent,$('zt').textContent,$('cl').textContent]=vz&&cur==='favoritos'?['Sua lista ainda está vazia','Toque no coração dos lugares que te interessarem e eles aparecem aqui.','Ver todos os lugares']:vz?['Não achei “'+Q+'”','Confira o nome, ou busque pelo bairro ou pelo tipo de comida.','Ver todos os lugares']:['Nada com esses filtros',open?'Tire o "Aberto agora" ou escolha outra região.':'Escolha outra região.','Limpar filtros'];if(m)pins(id)};
 const pos={};let ida=0;history.scrollRestoration='manual';addEventListener('scroll',()=>{if(!dt.open)pos[cur+Q]=scrollY},{passive:true});
 const abre=(k,volta,foco)=>{const y=volta?pos[k+(k==='busca'?Q:'')]||0:0;cur=k;vt=0;if(document.activeElement!==$('q'))$('q').value=k==='busca'?Q:'';$('lx').hidden=!$('q').value;$('home').hidden=!!k;$('res').hidden=!k;if(k){go();if(foco)$('tt').focus({preventScroll:true})}else{document.body.classList.remove('mm');prat();nav()}scrollTo(0,y)};
-const rota=()=>{let h=location.hash.slice(1);const v=!ida;ida=0;if(h.startsWith('busca=')){try{Q=decodeURIComponent(h.slice(6))}catch(e){Q=''}h='busca'}else Q='';if(h==='busca'&&!Q)h='tudo';if(v&&!h)open=mapa=false;abre(NOME[h]||h==='busca'?h:'',v,1);if(alvoM){const a=alvoM;alvoM=0;go(a)}};
+// O navegador avisa a mesma troca duas vezes (popstate e hashchange): visto evita desenhar de novo.
+let visto;const rota=()=>{visto=location.hash;let h=location.hash.slice(1);const v=!ida;ida=0;if(h.startsWith('busca=')){try{Q=decodeURIComponent(h.slice(6))}catch(e){Q=''}h='busca'}else Q='';if(h==='busca'&&!Q)h='tudo';if(v&&!h)open=mapa=false;abre(NOME[h]||h==='busca'?h:'',v,1);if(alvoM){const a=alvoM;alvoM=0;go(a)}};
 const vai=k=>{ida=1;if(location.hash.slice(1)===k)rota();else location.hash=k};
 const novo=(o,m)=>{Q='';$('r').value='';open=!!o;mapa=!!m};
 
@@ -485,10 +486,10 @@ if(x=q('[data-k]')){const k=x.dataset.k;if(ts[k])return ts[k]();novo();return va
 if(x=q('[data-r]')){novo();$('r').value=x.dataset.r;return vai('tudo')}
 if(x=q('[data-n]')){const k=x.dataset.n;if(k==='sortear')return sorteia();if(k==='mapa'){if(cur&&!W.matches){if(!mapa)troca();return}novo(0,1);return vai('tudo')}novo();return vai(k==='lista'?'favoritos':'inicio')}};
 $('lg').onclick=e=>{e.preventDefault();novo();vai('inicio')};$('hm').onclick=()=>{novo(0,1);vai('tudo')};
-let tb=0;const busca=(v,vivo)=>{const j=cur==='busca';Q=v;const h='#busca='+encodeURIComponent(v);if(!j){$('r').value='';open=mapa=false}if(vivo){j?history.replaceState(null,'',h):history.pushState(null,'',h);j?go():abre('busca');if(j)scrollTo(0,0)}else{ida=1;if(j||location.hash===h){history.replaceState(null,'',h);rota()}else location.hash=h}};
+let tb=0;const busca=(v,vivo)=>{const j=cur==='busca';Q=v;const h='#busca='+encodeURIComponent(v);if(!j){$('r').value='';open=mapa=false}if(vivo){j?history.replaceState(null,'',h):history.pushState(null,'',h);visto=location.hash;j?go():abre('busca');if(j)scrollTo(0,0)}else{ida=1;if(j||location.hash===h){history.replaceState(null,'',h);rota()}else location.hash=h}};
 $('q').oninput=()=>{const v=$('q').value.trim();$('lx').hidden=!$('q').value;clearTimeout(tb);tb=setTimeout(()=>{if(v.length>1||cur==='busca'&&v)busca(v,1)},180)};
 $('busca').onsubmit=e=>{e.preventDefault();clearTimeout(tb);const v=$('q').value.trim();if(!v)return $('q').focus();$('q').blur();busca(v)};
-$('lx').onclick=()=>{$('q').value='';$('lx').hidden=true;$('q').focus();if(cur==='busca'){novo();history.replaceState(null,'','#tudo');abre('tudo')}};
+$('lx').onclick=()=>{$('q').value='';$('lx').hidden=true;$('q').focus();if(cur==='busca'){novo();history.replaceState(null,'','#tudo');visto='#tudo';abre('tudo')}};
 // Guarda a ficha que estava à vista para a volta do mapa cair no mesmo lugar.
 let vt=0;const guarda=a=>{a??=[...document.querySelectorAll('#l article')].find(x=>x.getBoundingClientRect().bottom>$('f').getBoundingClientRect().bottom+40);vt=a&&scrollY>0?[a.id,a.getBoundingClientRect().top]:0};
 const mud=()=>go(),troca=()=>{if(!mapa)guarda();mapa=!mapa;mud();if(mapa)return scrollTo(0,0);const a=vt&&$(vt[0]);a?scrollBy(0,a.getBoundingClientRect().top-vt[1]):scrollTo(0,0)};
@@ -508,7 +509,7 @@ $('cl').onclick=()=>{if(!base(cur).length){novo();vai('tudo')}else{open=false;$(
 {const m=new Map();B.forEach(b=>b.q.forEach(([n,u])=>{const k=n.toLowerCase().replace('@','');m.has(k)||m.set(k,{n,l:[]});const o=m.get(k);if(n[0]=='@')o.n=n;o.l.some(x=>x[0]===b.n)||o.l.push([b.n,u])}));$('qi').innerHTML=[...m.values()].sort((a,b)=>b.l.length-a.l.length||a.n.localeCompare(b.n)).map(o=>`<details><summary>${E(o.n)}<span aria-label="${o.l.length} ${o.l.length>1?'lugares':'lugar'}">${o.l.length}</span>${ic('baixo')}</summary><div>${o.l.sort((a,b)=>a[0].localeCompare(b[0])).map(x=>`<a href="${E(x[1])}" target="_blank" rel="noopener">${E(x[0])}</a>`).join('')}</div></details>`).join('')}
 // Mês da última conferência dos dados. Troque ao atualizar a lista.
 const ATUALIZADO='2026-12';$('at').textContent=new Date(ATUALIZADO+'-15T12:00').toLocaleDateString('pt-BR',{month:'long',year:'numeric'});
-let rt=0;const muda=()=>{if(dt.open){dt.close();if(location.hash===dh)return}clearTimeout(rt);rt=setTimeout(rota)};
+let rt=0;const muda=()=>{if(dt.open){dt.close();if(location.hash===dh)return}clearTimeout(rt);if(location.hash!==visto)rt=setTimeout(rota)};
 addEventListener('popstate',muda);addEventListener('hashchange',()=>{if(!dt.open)muda()});rota();
 addEventListener('claude:export',e=>e.detail.setRows('#l',B.map(b=>({Casa:b.n,Tipo:b.k,Bairro:b.b,Nota:String(b.no),Descrição:b.t,Endereço:b.e,Maps:maps(b)}))));
 }
