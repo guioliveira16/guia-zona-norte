@@ -21,7 +21,7 @@ Uma seleção só da Zona Norte, organizada pela ocasião (com quem e para quê)
 Página única em português, aberta por link no celular ou no computador. Sai dela para o Google Maps ("Chegar") e para o Instagram do lugar.
 
 ## Capabilities and Constraints
-- 272 lugares com nota (quando há fonte confiável), número de avaliações, faixa de preço, horário por dia, descrição curta, o que pedir, bairro, região e coordenadas.
+- 274 lugares com nota (quando há fonte confiável), número de avaliações, faixa de preço, horário por dia, descrição curta, o que pedir, bairro, região e coordenadas.
 - Entradas: ocasião, vontade (tipo de comida), abertos agora, busca, mapa, lista pessoal e sorteio.
 - Filtros por região e por aberto agora; ordem por distância de um metrô, de um bairro ou da própria pessoa.
 - Lista "Quero ir" guardada só no navegador, na chave `zn-fav`. Listas já salvas precisam continuar funcionando.
@@ -35,7 +35,7 @@ Página única em português, aberta por link no celular ou no computador. Sai d
 - Pedido do dono para o redesenho: mais realista e menos caricato, layout mais limpo, ícones e ilustrações refinados, formato moderno, com boas práticas de UX e interface. O visual anterior é referência do que evitar ("cara de guia dos anos 90").
 
 ## Evidence on Hand
-- Dados dos 272 lugares e links das indicações dentro de `index.html`.
+- Dados dos 274 lugares e links das indicações dentro de `index.html`.
 - Não há foto de nenhum dos lugares. O dono aprovou fotos livres (Unsplash) por tipo de comida ou ocasião, com aviso de que são ilustrativas. Nunca apresentar uma foto como sendo da casa.
 - "Quem indica" e os selos Consagrado, Achado e Indicado são dados reais. O formato deles pode mudar.
 
