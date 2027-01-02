@@ -1,6 +1,6 @@
 # Pra onde hoje, ZN?
 
-Guia de 274 bares, restaurantes, sushis, padarias, cafés e docerias da Zona Norte de São Paulo.
+Guia de 276 bares, restaurantes, sushis, padarias, cafés e docerias da Zona Norte de São Paulo.
 
 **Abrir o guia:** https://guioliveira16.github.io/guia-zona-norte/
 
